@@ -1,13 +1,13 @@
 # 🎓 CampusConnect – Student Registration & Management System
 
-\<p align="center">   \<strong>A Smart, Simple & Responsive Student Management Application\</strong> \</p>
+<p align="center">   \<strong>A Smart, Simple & Responsive Student Management Application\</strong> </p>
 
-\<p align="center">   Built with React.js ⚛️ | Modern UI | Responsive Design \</p>
+<p align="center">   Built with React.js ⚛️ | Modern UI | Responsive Design \</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://github.com/prajuCodeCraft](https://github.com/prajuCodeCraft)">GitHub Profile\</a> |
-&#x20; \<a href="[https://github.com/prajuCodeCraft/CampusConnect](https://github.com/prajuCodeCraft/CampusConnect)">Project Repository\</a>
-\</p>
+&#x20; \<a href="[https://github.com/prajuCodeCraft/CampusConnect](https://github.com/prajuCodeCraft/CampusConnect)">Project Repository</a>
+</p>
 
 ---
 
@@ -171,10 +171,9 @@ Project: CampusConnect
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
-
-\<p align="center">
+</p>
+<p align="center">
 &#x20; Made with ❤️ using React.js
-\</p>
+</p>
