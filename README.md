@@ -1,16 +1,5 @@
 # 🎓 CampusConnect – Student Registration & Management System
 
-<p align="center">   \<strong>A Smart, Simple & Responsive Student Management Application\</strong> </p>
-
-<p align="center">   Built with React.js ⚛️ | Modern UI | Responsive Design \</p>
-
-<p align="center">
-&#x20; \<a href="[https://github.com/prajuCodeCraft](https://github.com/prajuCodeCraft)">GitHub Profile\</a> |
-&#x20; \<a href="[https://github.com/prajuCodeCraft/CampusConnect](https://github.com/prajuCodeCraft/CampusConnect)">Project Repository</a>
-</p>
-
----
-
 ## 📌 About The Project
 
 **CampusConnect** is a React.js-based Student Registration and Management Application designed to simplify student information management through a clean, interactive, and responsive dashboard.
