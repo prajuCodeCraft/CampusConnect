@@ -78,7 +78,7 @@ Follow these steps to run CampusConnect locally.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CampusConnect.git
+git clone https://github.com/https://github.com/prajuCodeCraft/CampusConnect.git
 ```
 
 **2. Navigate to the project directory**
