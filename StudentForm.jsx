@@ -72,7 +72,7 @@ function StudentForm({ onAddStudent, editingStudent, onUpdateStudent, onCancelEd
         <div className="form-grid">
           <div className="form-group">
             <label>Full Name</label>
-            <input name="name" value={formData.name} onChange={handleChange} placeholder="Enter full name" pattern='[A-Za-z]{2,}' title='Enter a valid name' required />
+            <input name="name" value={formData.name} onChange={handleChange} placeholder="Enter full name" title='Enter a valid name' required />
           </div>
 
           <div className="form-group">
