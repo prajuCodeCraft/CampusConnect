@@ -116,15 +116,6 @@ Provides options to:
 
 Uses browser Local Storage to retain student records between page refreshes.
 
-## 📸 Screenshots
-
-Upload your actual project screenshots into a `screenshots` folder and use:
-
-```markdown
-![Dashboard](screenshots/dashboard.png)
-![Student Management](screenshots/student-list.png)
-![Registration Form](screenshots/registration-form.png)
-![Mobile Responsive View](screenshots/mobile-view.png)
 ```
 
 ## 🎯 Learning Outcomes
